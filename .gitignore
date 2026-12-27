@@ -1,0 +1,11 @@
+# Binaries
+/demomaker
+*.exe
+
+# Recorded demo outputs (keep tapes/)
+demos/
+
+# OS / editor
+.DS_Store
+*.swp
+*~

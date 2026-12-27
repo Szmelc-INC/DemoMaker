@@ -1,0 +1,55 @@
+name = "tesserae"
+title = "tesserae — Live TUI dashboard"
+description = "Self-contained streaming control panel demo with interactive spike, calm, and normal controls."
+cols = 116
+rows = 32
+theme = "catppuccin-mocha"
+idle_time_limit = 4.0
+requires = ["tesserae"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "tesserae /usr/share/doc/tesserae-git/examples/demo.toml"
+wait_for = "DEMO SERVICE"
+timeout = 8.0
+settle = 1.2
+shot = "normal-load"
+caption = "Live streaming dashboard — normal load"
+hold = 2.4
+
+[[step]]
+key = "1"
+settle = 1.6
+shot = "load-spike"
+caption = "Key 1 — triggering load spike"
+hold = 2.6
+
+[[step]]
+key = "2"
+settle = 1.6
+shot = "calm-mode"
+caption = "Key 2 — calming down"
+hold = 2.2
+
+[[step]]
+key = "3"
+sleep = 0.8
+
+[[step]]
+key = "q"
+sleep = 0.4

@@ -1,0 +1,62 @@
+name = "msh"
+title = "msh — Modern Shell TUI"
+description = "Interactive manager for zsh addons, aliases, functions, env, secrets, dirs, snapshots, and themes."
+cols = 114
+rows = 32
+theme = "nord"
+idle_time_limit = 3.5
+requires = ["msh"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "/usr/bin/msh tui"
+wait_for = "Addons"
+timeout = 8.0
+settle = 0.45
+shot = "addons-tab"
+caption = "Tab 1 — Addons manager"
+hold = 2.2
+
+[[step]]
+key = "Tab"
+settle = 0.35
+shot = "aliases-tab"
+caption = "Tab 2 — Aliases"
+hold = 1.8
+
+[[step]]
+key = "Tab"
+settle = 0.35
+shot = "functions-tab"
+caption = "Tab 3 — Functions"
+hold = 1.8
+
+[[step]]
+key = "?"
+settle = 0.35
+shot = "keys-overlay"
+caption = "? — keyboard shortcuts overlay"
+hold = 2.5
+
+[[step]]
+key = "Escape"
+settle = 0.25
+
+[[step]]
+key = "q"
+sleep = 0.4

@@ -1,0 +1,145 @@
+name = "szmelc"
+title = "szmelc — Szmelc Core Full Tour"
+description = "Complete walkthrough of Szmelc Core: Apps, live search, Processes, Tools/Package Managers, Monitors, and OS Dashboard (Hardware, Firmware, Software)."
+cols = 118
+rows = 34
+theme = "catppuccin-mocha"
+idle_time_limit = 4.0
+requires = ["szmelc"]
+
+[human]
+pace = "fast"
+burst = true
+typo_rate = 0.0
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+mp4 = false
+speed = 1.0
+fps = 24
+
+# ── F9: SZMELC ────────────────────────────────────────────────────────────────
+[[step]]
+cmd = "szmelc"
+wait_for = "SZMELC CORE"
+timeout = 8.0
+settle = 0.5
+shot = "apps-overview"
+caption = "F9 ◆ Apps — installed & available Szmelc software"
+hold = 2.4
+
+[[step]]
+keys = ["Down", "Down", "Down", "Down", "Down", "Down"]
+gap = 0.13
+settle = 0.25
+shot = "browse-apps"
+caption = "Fast browsing through the package catalog"
+hold = 1.8
+
+[[step]]
+keys = ["Down", "Down", "Down", "Down", "Down", "Down"]
+gap = 0.12
+settle = 0.25
+hold = 1.4
+
+[[step]]
+key = "/"
+settle = 0.15
+
+[[step]]
+type = "termo"
+enter = false
+speed = 1.3
+settle = 0.35
+shot = "search-filter"
+caption = "/ termo — instant live filtering & details pane"
+hold = 2.4
+
+[[step]]
+key = "Escape"
+settle = 0.25
+
+[[step]]
+key = "3"
+wait_for = "procs"
+timeout = 4.0
+settle = 0.35
+shot = "szmelc-processes"
+caption = "F9 › 3 Processes — live memory bar & Szmelc processes"
+hold = 2.2
+
+# ── F10: TOOLS ────────────────────────────────────────────────────────────────
+[[step]]
+key = "F10"
+wait_for = "pacman"
+timeout = 6.0
+settle = 0.5
+shot = "tools-managers"
+caption = "F10 ⚒ Tools — 16 package managers, repos & details"
+hold = 2.8
+
+[[step]]
+keys = ["Down", "Down", "Down"]
+gap = 0.16
+settle = 0.25
+shot = "tools-flatpak"
+caption = "Inspecting yay & flatpak repositories"
+hold = 1.8
+
+# ── F11: MONITORS ─────────────────────────────────────────────────────────────
+[[step]]
+key = "F11"
+wait_for = "dashboard"
+timeout = 5.0
+settle = 0.6
+shot = "monitors-overview"
+caption = "F11 ▤ Monitors — live system dashboard & CPU cores"
+hold = 2.6
+
+# ── F12: OS DASHBOARD ─────────────────────────────────────────────────────────
+[[step]]
+key = "F12"
+wait_for = "ARCH LINUX"
+timeout = 5.0
+settle = 0.5
+shot = "os-dashboard"
+caption = "F12 ▣ OS › Dashboard — system fetch & ASCII logo"
+hold = 2.8
+
+[[step]]
+key = "2"
+wait_for = "Memory"
+timeout = 4.0
+settle = 0.45
+shot = "os-hardware"
+caption = "F12 ▣ OS › Hardware — CPU, RAM, Swap & GPU"
+hold = 2.6
+
+[[step]]
+key = "3"
+wait_for = "BIOS"
+timeout = 4.0
+settle = 0.45
+shot = "os-firmware"
+caption = "F12 ▣ OS › Firmware — motherboard & BIOS/UEFI"
+hold = 2.3
+
+[[step]]
+key = "4"
+wait_for = "Session"
+timeout = 4.0
+settle = 0.45
+shot = "os-software"
+caption = "F12 ▣ OS › Software — OS, Kernel, Wayland & Shell"
+hold = 2.6
+
+[[step]]
+key = "q"
+sleep = 0.5

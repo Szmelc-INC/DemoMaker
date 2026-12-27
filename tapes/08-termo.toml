@@ -1,0 +1,39 @@
+name = "termo"
+title = "termo — Terminal media renderer"
+description = "High-speed terminal video & image renderer with rich live look controls."
+cols = 108
+rows = 30
+theme = "gruvbox-dark"
+idle_time_limit = 3.5
+requires = ["termo"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "termo keys play"
+settle = 0.4
+shot = "play-keys"
+caption = "termo keys play — playback & look shortcuts"
+hold = 2.4
+
+[[step]]
+clear = true
+cmd = "termo keys video"
+settle = 0.4
+shot = "video-keys"
+caption = "termo keys video — glyph, palette & dither controls"
+hold = 2.6

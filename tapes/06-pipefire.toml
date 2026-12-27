@@ -1,0 +1,31 @@
+name = "pipefire"
+title = "pipefire — PipeWire stack CLI"
+description = "Unified PipeWire graph inspector, router, mixer, snapshot manager, and doctor."
+cols = 110
+rows = 32
+theme = "tokyo-night"
+idle_time_limit = 3.5
+requires = ["pipefire"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "pipefire --help"
+settle = 0.45
+shot = "help"
+caption = "pipefire — unified PipeWire CLI overview"
+hold = 2.8

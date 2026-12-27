@@ -1,0 +1,55 @@
+name = "ultui"
+title = "ultui — Config-driven TUI runtime"
+description = "Declarative JSON TUI screens rendered headless and interactively."
+cols = 112
+rows = 30
+theme = "dracula"
+idle_time_limit = 3.5
+requires = ["ultui"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "ultui render /usr/share/doc/ultui-git/examples/hello.json 104x22"
+settle = 0.5
+shot = "hello-render"
+caption = "ultui render — headless frame output"
+hold = 2.2
+
+[[step]]
+clear = true
+cmd = "ultui run /usr/share/doc/ultui-git/examples/hello.json"
+settle = 0.55
+shot = "hello-live"
+caption = "ultui run — interactive TUI"
+hold = 2.4
+
+[[step]]
+key = "F1"
+settle = 0.4
+shot = "help-dialog"
+caption = "F1 — built-in help overlay"
+hold = 2.2
+
+[[step]]
+key = "Escape"
+settle = 0.25
+
+[[step]]
+keys = ["Ctrl+c", "y"]
+gap = 0.35
+sleep = 0.4

@@ -1,0 +1,31 @@
+name = "szajs-code"
+title = "szajs-code — Agent CLI"
+description = "Non-destructive CLI flags overview of szajs-code."
+cols = 112
+rows = 30
+theme = "one-dark"
+idle_time_limit = 3.5
+requires = ["szajs-code"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "szajs-code --help | head -n 26"
+settle = 0.45
+shot = "help"
+caption = "szajs-code — CLI options overview"
+hold = 2.6

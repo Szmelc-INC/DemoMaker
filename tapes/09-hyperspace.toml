@@ -1,0 +1,31 @@
+name = "hyperspace"
+title = "hyperspace — Hyprland environment manager"
+description = "Unified Hyprland module, keybind, profile, and backup CLI/TUI."
+cols = 108
+rows = 32
+theme = "github-dark"
+idle_time_limit = 3.5
+requires = ["hyperspace"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "hyperspace --help"
+settle = 0.45
+shot = "overview"
+caption = "hyperspace — commands overview (set HYPERSPACE_ROOT for live TUI)"
+hold = 2.8

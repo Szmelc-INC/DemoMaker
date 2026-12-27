@@ -1,0 +1,67 @@
+name = "agentic"
+title = "agentic — AI harness & budget TUI"
+description = "Full-screen dashboard for providers, usage windows, sessions, profiles, backups, ARMY, and help."
+cols = 114
+rows = 32
+theme = "tokyo-night"
+idle_time_limit = 3.5
+requires = ["agentic"]
+
+[human]
+pace = "fast"
+burst = true
+
+[style]
+font_size = 15
+line_height = 1.32
+chrome = "macos"
+shadow = true
+
+[export]
+gif = true
+webm = true
+speed = 1.0
+fps = 24
+
+[[step]]
+cmd = "agentic tui"
+wait_for = "Status"
+timeout = 8.0
+settle = 0.5
+shot = "status-dashboard"
+caption = "Tab 1 — provider limits, usage windows & pace"
+hold = 2.8
+
+[[step]]
+key = "Tab"
+settle = 0.35
+shot = "sessions-tab"
+caption = "Tab 2 — active sessions"
+hold = 1.8
+
+[[step]]
+key = "Tab"
+settle = 0.35
+shot = "profiles-tab"
+caption = "Tab 3 — harness profiles"
+hold = 1.8
+
+[[step]]
+key = "?"
+settle = 0.3
+shot = "help-overlay"
+caption = "? — keyboard shortcuts & commands"
+hold = 2.4
+
+[[step]]
+key = "Escape"
+settle = 0.2
+
+[[step]]
+key = "1"
+settle = 0.3
+hold = 1.0
+
+[[step]]
+key = "q"
+sleep = 0.4
